@@ -7,10 +7,10 @@ The app provides a native interface to NextDNS, a DNS-based filtering service th
 PetDNS Pro unlocks advanced multi-profile management: users can search and compare logs across all profiles simultaneously, update allow and denylists on every profile with a single tap, view combined cross-profile analytics, and build custom automation workflows using Siri and the iOS Shortcuts app. Aggregated profile data is also available in the dashboard and widgets.
 
 The app stores the user's NextDNS API key exclusively on-device using Apple's secure storage. No personal data is collected, transmitted, or stored by the developer. All account data and profile configurations are fetched directly from the NextDNS API on the user's device.
-ed, transmitted, or stored by the app's developer. All NextDNS account data is fetched directly from the NextDNS API on the user's device.
 
 ## Pages
 
 - [Home](https://luke-dev26.github.io/PetDNS/): App overview, features, and App Store download link.
 - [iOS Shortcuts](https://luke-dev26.github.io/PetDNS/shortcuts.html): A gallery of ready-made Siri and iOS Shortcuts for use with PetDNS, including Share Sheet integration, connection checking, and Apple Intelligence-powered profile summaries.
+- [Support and Feedback](https://luke-dev26.github.io/PetDNS/support.html): How to report bugs, request features, or contact the developer via GitHub, email, or Reddit.
 - [Privacy Policy](https://luke-dev26.github.io/PetDNS/privacy.html): Full privacy policy. PetDNS collects no personal data.
