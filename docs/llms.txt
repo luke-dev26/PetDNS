@@ -1,16 +1,16 @@
 # PetDNS
 
-> PetDNS is a fully native iOS app that gives users complete control over their NextDNS profiles directly from their iPhone or iPad. It is an independent third-party client and is not affiliated with or endorsed by NextDNS.
+> PetDNS is a fully native iOS app that lets people see and change their NextDNS protection from iPhone and iPad. It is an independent third-party client and is not affiliated with or endorsed by NextDNS.
 
-The app provides a native interface to NextDNS, a DNS-based filtering service that blocks advertisements, trackers, and threats. Users can perform deep DNS log searches with extensive filtering, update allowlists and denylists, view detailed query analytics, and manage all profile settings—including advanced configurations—entirely from their device. A customizable dashboard and dynamic widgets provide at-a-glance network status.
+The app provides a native interface to NextDNS, a DNS-based filtering service that blocks advertisements, trackers, and threats. People can search and filter DNS logs, update allowlists and denylists, view detailed query analytics, and manage all profile settings, including advanced ones, from their device. A customizable dashboard and dynamic widgets show the state of the network at a glance.
 
-PetDNS Pro unlocks advanced multi-profile management: users can search and compare logs across all profiles simultaneously, update allow and denylists on every profile with a single tap, view combined cross-profile analytics, and build custom automation workflows using Siri and the iOS Shortcuts app. Aggregated profile data is also available in the dashboard and widgets.
+PetDNS Pro unlocks advanced multi-profile management: people can search and compare logs across all profiles simultaneously, update allowlists and denylists on every profile with a single tap, view combined cross-profile analytics, and build custom automation workflows using Siri and the iOS Shortcuts app. Aggregated profile data is also available in the dashboard and widgets.
 
-The app stores the user's NextDNS API key exclusively on-device using Apple's secure storage. No personal data is collected, transmitted, or stored by the developer. All account data and profile configurations are fetched directly from the NextDNS API on the user's device.
+The app stores the user's NextDNS API key on-device using Apple's secure storage. If the user turns on the optional iCloud Sync, API keys are also stored in their iCloud Keychain, and key names, domain notes, and some app settings sync through their own iCloud account. No personal data is collected, received, or stored by the developer. All account data and profile configurations are fetched directly from the NextDNS API on the user's device.
 
 ## Pages
 
 - [Home](https://luke-dev26.github.io/PetDNS/): App overview, features, and App Store download link.
 - [iOS Shortcuts](https://luke-dev26.github.io/PetDNS/shortcuts.html): A gallery of ready-made Siri and iOS Shortcuts for use with PetDNS, including Share Sheet integration, connection checking, and Apple Intelligence-powered profile summaries.
 - [Support and Feedback](https://luke-dev26.github.io/PetDNS/support.html): How to report bugs, request features, or contact the developer via GitHub, email, or Reddit.
-- [Privacy Policy](https://luke-dev26.github.io/PetDNS/privacy.html): Full privacy policy. PetDNS collects no personal data.
+- [Privacy Policy](https://luke-dev26.github.io/PetDNS/privacy.html): Full privacy policy, including how optional iCloud Sync works. The developer collects no personal data.

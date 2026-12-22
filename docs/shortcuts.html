@@ -7,18 +7,13 @@
   <title>iOS Shortcuts — PetDNS</title>
 
   <meta name="description"
-    content="Power-user Siri and iOS Shortcuts for PetDNS. Add domains from Safari, inspect your connection, update linked IPs, and bulk-manage allowlist and denylist entries.">
+    content="Ready-made Siri and iOS Shortcuts for PetDNS. Block a domain from Safari, check your connection, update a linked IP, and import a list of domains.">
 
   <meta property="og:title" content="iOS Shortcuts — PetDNS">
   <meta property="og:description"
-    content="Power-user Siri and iOS Shortcuts for PetDNS. Add domains from Safari, inspect your connection, update linked IPs, and automate profile workflows.">
+    content="Ready-made Siri and iOS Shortcuts for PetDNS. Block a domain from Safari, check your connection, update a linked IP, and import a list of domains.">
   <meta property="og:url" content="https://luke-dev26.github.io/PetDNS/shortcuts.html">
   <meta property="og:type" content="website">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap"
-    rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 
@@ -41,72 +36,57 @@
     </div>
   </nav>
 
-  <main class="page-shell">
-    <section class="page-hero">
-      <h1>iOS Shortcuts built for profile control and fast action.</h1>
-      <p>The following shortcuts are examples of how to use PetDNS with Siri and the Shortcuts app. These shortcuts are designed to be quickly added to your library and ready for use immediately. Tap any title below to add the shortcut directly to your library.
-      </p>
+  <main class="page">
+    <section class="page-intro">
+      <h1>iOS Shortcuts</h1>
+      <p>Ready-made shortcuts for using PetDNS with Siri and the Shortcuts app. Tap a title to add that shortcut to your library.</p>
     </section>
 
-    <section class="section" style="margin-top:2rem;">
-      <div class="feature-box">
-        <strong>Shortcut Requests</strong>
-        <p>Need a shortcut made or want to share your own Shortcut? <a href="support.html" target="_blank">Contact me</a> to share your idea!</p>
-      </div>
-    </section>
+    <div class="shortcut-grid">
+      <article class="card shortcut-card">
+        <h3><a href="https://www.icloud.com/shortcuts/c76b0f600bd9456898855239575adde0">Deny/Allow Domain from Share Sheet</a></h3>
+        <p>Add the site you're on to a profile's allowlist or denylist, straight from Safari and the Share Sheet. Handy when a page isn't loading the way it should.</p>
+      </article>
 
-    <section class="section" style="margin-top:2rem;">
-      <div class="shortcut-grid">
-        <article class="shortcut-card">
-          <h3><a href="https://www.icloud.com/shortcuts/c76b0f600bd9456898855239575adde0">Deny/Allow Domain from Share Sheet</a></h3>
-          <p>Add the current page domain to the selected profile’s allowlist or denylist directly from Safari and the
-            iOS Share Sheet. Useful for fast troubleshooting and targeted filtering.</p>
-        </article>
+      <article class="card shortcut-card">
+        <h3><a href="https://www.icloud.com/shortcuts/4d41e994f96a41df824b99202575baa9">Check NextDNS Connection</a></h3>
+        <p>Check that this device is using NextDNS, and see which profile is active. Use it on its own or as a step in a larger automation.</p>
+      </article>
 
-        <article class="shortcut-card">
-          <h3><a href="https://www.icloud.com/shortcuts/4d41e994f96a41df824b99202575baa9">Check NextDNS Connection</a>
-          </h3>
-          <p>Validate your current NextDNS connection and confirm which profile is active. Designed for troubleshooting and use as an actionable step inside larger automations.</p>
-        </article>
+      <article class="card shortcut-card">
+        <h3><a href="https://www.icloud.com/shortcuts/4dc4cd760e3a4d7cb67ba3f5aa556f88">AI Overview of Profile (iOS 27)</a></h3>
+        <p>Get a plain-language summary of a profile's settings from Apple Intelligence. It uses Apple's Private Cloud Compute, which you can change in the Shortcuts app.</p>
+        <p>On iOS 26, use <a href="https://www.icloud.com/shortcuts/3771af32c2354adab01809ac71886cb6">AI Overview of Profile (iOS 26)</a>.</p>
+      </article>
 
-        <article class="shortcut-card">
-          <h3><a href="https://www.icloud.com/shortcuts/4dc4cd760e3a4d7cb67ba3f5aa556f88">AI Overview of Profile (iOS 27)</a></h3>
-          <p>Generate a natural-language summary of the current profile configuration using Apple Intelligence. Ideal
-            for fast review and quick understanding of complex profile state. Uses Apple's Private Cloud Compute by default but can be adjusted inside the Shortcuts app.
-          For a version of this that works on iOS 26, use this link: <a href="https://www.icloud.com/shortcuts/3771af32c2354adab01809ac71886cb6">AI Overview of Profile (iOS 26)</a>
-          </p>
-        </article>
+      <article class="card shortcut-card">
+        <h3><a href="https://www.icloud.com/shortcuts/c92e2bb4e72447e7971aaaad5de10888">AI Recommendations for Profile (iOS 26)</a></h3>
+        <p>Get suggestions from Apple Intelligence based on a profile's current settings. It uses Apple's Private Cloud Compute, which you can change in the Shortcuts app.</p>
+      </article>
 
-        <article class="shortcut-card">
-          <h3><a href="https://www.icloud.com/shortcuts/c92e2bb4e72447e7971aaaad5de10888">AI Recommendations for
-              Profile (iOS 26)</a></h3>
-          <p>Use Apple Intelligence to generate recommendations based on the profile’s current settings. Helpful for
-            reviewing configuration intent and exploring optimization ideas. Uses Apple's Private Cloud Compute by default but can be adjusted inside the Shortcuts app.</p>
-        </article>
+      <article class="card shortcut-card">
+        <h3><a href="https://www.icloud.com/shortcuts/8bcabc1b322e401a8f8ff40e07eb96ff">Update Profile Linked IP</a></h3>
+        <p>Keep a profile's linked IP address up to date, which helps if your network's address changes. The shortcut asks for your Profile ID and Update Token when you add it. Both are on the setup screen in the Profile tab of PetDNS.</p>
+      </article>
 
-        <article class="shortcut-card">
-          <h3><a href="https://www.icloud.com/shortcuts/8bcabc1b322e401a8f8ff40e07eb96ff">Update Profile Linked IP</a>
-          </h3>
-          <p>Automate updates to a profile’s linked IP address. Useful for managed or dynamic networking situations. When setting up the Shortcut, you will be prompted to enter your Profile ID and Update Token. These can be found inside PetDNS by navigating to "Setup on your Devices" in the Profile tab.
-          </p>
-        </article>
+      <article class="card shortcut-card">
+        <h3><a href="https://www.icloud.com/shortcuts/fdbb74f016714caca0585e0461829743">Bulk Domain Import</a></h3>
+        <p>Import a list of domains from a text file into a profile's allowlist or denylist. If you need to make the text file first, use Create Domain Import TXT File. Requires PetDNS Pro and PetDNS 2.2 or later.</p>
+        <p>On PetDNS 2.1 or earlier, use <a href="https://www.icloud.com/shortcuts/441e461bf70d45858bcca9321e02d627">Bulk Domain Import v1</a>.</p>
+      </article>
 
-        <article class="shortcut-card">
-          <h3><a href="https://www.icloud.com/shortcuts/fdbb74f016714caca0585e0461829743">Bulk Domain Import</a></h3>
-          <p>Import a domain list from a text file into either the allowlist or denylist for a selected profile.
-            Designed for larger-scale housekeeping and repeatable blocklist management. If you do not have an easy way to create a text file, you can use the "Create Domain Import TXT File" shortcut to create one. Requires PetDNS Pro. Also requires PetDNS version 2.2 or later.
-          For a version of this that works on PetDNS 2.1 and older, use this link: <a href="https://www.icloud.com/shortcuts/441e461bf70d45858bcca9321e02d627">Bulk Domain Import v1</a>
-          </p>
-        </article>
+      <article class="card shortcut-card">
+        <h3><a href="https://www.icloud.com/shortcuts/2463c5ef8dff4888900ced4f4c0ae485">Create Domain Import TXT File</a></h3>
+        <p>Make a text file of domains for Bulk Domain Import. Edit the shortcut, enter your domains, then run it.</p>
+      </article>
 
-        <article class="shortcut-card">
-          <h3><a href="https://www.icloud.com/shortcuts/2463c5ef8dff4888900ced4f4c0ae485">Create Domain Import TXT File</a></h3>
-          <p>This shortcut helps you create a text file containing a list of domains that can be used with the "Bulk Domain Import" shortcut. To create the file, edit the shortcut and enter the domains you want to import, then run the shortcut.</p>
-        </article>
-      </div>
+      <article class="card">
+        <h3>Request or Share a Shortcut</h3>
+        <p>Need a shortcut that isn't here, or made one that others could use? <a href="support.html">Send your idea</a>.</p>
+      </article>
+    </div>
 
-      <p class="shortcut-note">More shortcuts are planned as the app grows or as more requests are submitted.</p>
-    </section>
+    <p class="note">More shortcuts are planned as PetDNS grows and requests come in.</p>
   </main>
 
   <footer>

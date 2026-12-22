@@ -9,19 +9,14 @@
   <meta name="googlebot" content="index,follow" />
 
   <meta name="description"
-    content="PetDNS gives you a faster way to manage your NextDNS profiles on iPhone. Review DNS logs, handle allowlists and denylists, and automate profile workflows with Siri and Shortcuts.">
+    content="See and change your NextDNS protection from iPhone and iPad. Search your DNS logs, update your allowlist and denylist, and automate with Siri and Shortcuts.">
 
   <meta property="og:title" content="PetDNS — NextDNS Management for iOS">
   <meta property="og:description"
-    content="PetDNS gives you a faster way to manage your NextDNS profiles on iPhone. Review logs, tune blocklists, and automate workflows with Siri and Shortcuts.">
+    content="See and change your NextDNS protection from iPhone and iPad. Search your DNS logs, update your allowlist and denylist, and automate with Siri and Shortcuts.">
   <meta property="og:url" content="https://luke-dev26.github.io/PetDNS/">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://luke-dev26.github.io/PetDNS/assets/images/dashboard.jpg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap"
-    rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 
   <script type="application/ld+json">
@@ -31,7 +26,7 @@
     "name": "PetDNS",
     "operatingSystem": "iOS",
     "applicationCategory": "UtilitiesApplication",
-    "description": "A native iOS app for managing NextDNS profiles. View DNS query logs, manage allow and denylists, and automate profile workflows with Siri and Shortcuts.",
+    "description": "A native iOS app for managing NextDNS profiles. Search DNS logs, update allowlists and denylists, and automate with Siri and Shortcuts.",
     "offers": {
       "@type": "Offer",
       "price": "0",
@@ -41,316 +36,6 @@
   }
   </script>
 
-  <style>
-    body {
-      background: #f5f8ff;
-    }
-
-    .hero {
-      background: linear-gradient(135deg, #0d6efd 0%, #0553c7 55%, #0b1529 100%);
-      color: var(--white);
-      padding: 5rem 1.5rem 4rem;
-    }
-
-    .hero-inner {
-      max-width: 1180px;
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 2rem;
-      align-items: center;
-    }
-
-    .eyebrow {
-      display: inline-block;
-      font-size: 0.76rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      background: rgba(255, 255, 255, 0.14);
-      color: rgba(255, 255, 255, 0.9);
-      border: 1px solid rgba(255, 255, 255, 0.2);
-      border-radius: 999px;
-      padding: 0.55rem 0.9rem;
-      margin-bottom: 1rem;
-    }
-
-    .hero h1 {
-      font-size: clamp(2.5rem, 5vw, 4.2rem);
-      line-height: 1.05;
-      margin-bottom: 1rem;
-    }
-
-    .hero p {
-      font-size: 1.15rem;
-      line-height: 1.7;
-      max-width: 620px;
-      color: rgba(255, 255, 255, 0.9);
-      margin-bottom: 2rem;
-    }
-
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 1rem;
-      margin-bottom: 1.75rem;
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: 0.85rem 1.5rem;
-      border-radius: 999px;
-      text-decoration: none;
-      font-weight: 700;
-      transition: transform 0.15s ease, opacity 0.15s ease;
-    }
-
-    .btn:hover {
-      transform: translateY(-1px);
-      opacity: 0.93;
-    }
-
-    .btn-primary {
-      background: var(--white);
-      color: var(--blue);
-    }
-
-    .btn-secondary {
-      background: rgba(255, 255, 255, 0.08);
-      color: var(--white);
-      border: 1px solid rgba(255, 255, 255, 0.22);
-    }
-
-    .hero-notes {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.75rem;
-      margin-top: 0.5rem;
-    }
-
-    .hero-note {
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      border-radius: 12px;
-      padding: 0.7rem 0.85rem;
-      font-size: 0.88rem;
-      color: rgba(255, 255, 255, 0.9);
-      backdrop-filter: blur(4px);
-    }
-
-    .hero-visual {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: rgba(11, 21, 41, 0.12);
-      border: 1px solid rgba(255, 255, 255, 0.18);
-      border-radius: 28px;
-      padding: 1rem;
-      box-shadow: 0 25px 50px rgba(9, 18, 38, 0.22);
-      min-height: 480px;
-    }
-
-    .hero-rotating-image {
-      display: block;
-      width: min(100%, 420px);
-      height: 560px;
-      object-fit: contain;
-      object-position: center;
-      border-radius: 22px;
-      background: #fff;
-      box-shadow: 0 12px 32px rgba(11, 21, 41, 0.12);
-      border: 1px solid rgba(11, 21, 41, 0.08);
-    }
-
-    .section {
-      max-width: 1180px;
-      margin: 0 auto;
-      padding: 4rem 1.5rem;
-    }
-
-    .stacked {
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 1.5rem;
-      align-items: stretch;
-    }
-
-    .panel {
-      background: var(--white);
-      border: 1px solid rgba(11, 21, 41, 0.06);
-      border-radius: 22px;
-      box-shadow: 0 20px 45px rgba(11, 21, 41, 0.04);
-      padding: 1.75rem;
-    }
-
-    .section-heading {
-      font-size: 0.8rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--blue);
-      margin-bottom: 0.8rem;
-    }
-
-    .big-title {
-      font-size: clamp(2rem, 3vw, 2.8rem);
-      line-height: 1.15;
-      letter-spacing: -0.04em;
-      color: var(--dark);
-      margin-bottom: 1rem;
-    }
-
-    .lead {
-      font-size: 1.1rem;
-      line-height: 1.8;
-      color: var(--body-text);
-      margin-bottom: 1.25rem;
-    }
-
-    .check-list {
-      list-style: none;
-      display: grid;
-      gap: 0.7rem;
-      padding: 0;
-      margin: 0;
-    }
-
-    .check-list li {
-      display: flex;
-      gap: 0.75rem;
-      align-items: flex-start;
-      color: var(--body-text);
-      line-height: 1.6;
-      font-size: 1rem;
-    }
-
-    .check-list li::before {
-      content: "✓";
-      width: 1.5rem;
-      height: 1.5rem;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      border-radius: 50%;
-      background: rgba(13, 110, 253, 0.12);
-      color: var(--blue);
-      font-weight: 700;
-      flex-shrink: 0;
-      margin-top: 0.1rem;
-    }
-
-    .feature-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 1.25rem;
-      margin-top: 2rem;
-    }
-
-    .feature-card {
-      background: rgba(255, 255, 255, 0.84);
-      border: 1px solid rgba(11, 21, 41, 0.06);
-      border-radius: 18px;
-      padding: 1.5rem;
-      box-shadow: 0 14px 32px rgba(11, 21, 41, 0.04);
-    }
-
-    .feature-card h3 {
-      font-size: 1.2rem;
-      margin: 0 0 0.8rem;
-      color: var(--dark);
-    }
-
-    .feature-card p {
-      margin: 0;
-      color: var(--body-text);
-      line-height: 1.75;
-      font-size: 1rem;
-    }
-
-    .promise {
-      background: var(--dark);
-      color: var(--white);
-      text-align: center;
-      padding: 4rem 1.5rem;
-    }
-
-    .promise-inner {
-      max-width: 860px;
-      margin: 0 auto;
-    }
-
-    .promise h2 {
-      font-size: clamp(2rem, 3vw, 2.8rem);
-      letter-spacing: -0.04em;
-      margin-bottom: 1rem;
-      color: var(--white);
-    }
-
-    .promise p {
-      font-size: 1.08rem;
-      line-height: 1.8;
-      color: rgba(255, 255, 255, 0.88);
-      margin: 0;
-    }
-
-    .screenshots {
-      background: #edf4ff;
-      border-top: 1px solid rgba(11, 21, 41, 0.05);
-      border-bottom: 1px solid rgba(11, 21, 41, 0.05);
-    }
-
-    .screenshot-strip {
-      display: flex;
-      gap: 1.25rem;
-      overflow-x: auto;
-      scroll-snap-type: x mandatory;
-      padding: 1rem 0 0.25rem;
-      margin-top: 1.5rem;
-    }
-
-    .screenshot-strip img {
-      height: 420px;
-      width: auto;
-      border-radius: 18px;
-      box-shadow: 0 12px 32px rgba(11, 21, 41, 0.12);
-      scroll-snap-align: start;
-      flex-shrink: 0;
-      background: var(--white);
-      border: 1px solid rgba(11, 21, 41, 0.05);
-    }
-
-    .cta-band {
-      text-align: center;
-      padding: 4rem 1.5rem 5rem;
-    }
-
-    .cta-band .panel {
-      max-width: 840px;
-      margin: 0 auto;
-      padding: 2rem;
-    }
-
-    .cta-band p {
-      margin: 0 0 1.5rem;
-      color: var(--body-text);
-      font-size: 1.08rem;
-      line-height: 1.7;
-    }
-
-    @media (max-width: 900px) {
-
-      .hero-inner,
-      .stacked {
-        grid-template-columns: 1fr;
-      }
-
-      .feature-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-  </style>
 </head>
 
 <body>
@@ -372,87 +57,80 @@
     </div>
   </nav>
 
-  <section class="hero">
-    <div class="hero-inner">
-      <div>
-        <h1>PetDNS brings complete control of your NextDNS profiles.</h1>
-        <p>Block trackers, monitor suspicious queries, and automate your NextDNS management from an iOS-native app built for empowerment and convenience.</p>
-        <div class="hero-actions">
-          <a href="https://apps.apple.com/us/app/petdns/id6772567385" class="btn btn-primary">Download on the App Store</a>
-          <a href="shortcuts.html" class="btn btn-secondary">See iOS Shortcuts</a>
+  <main>
+    <section class="hero">
+      <img src="assets/PetDNS-Logo-256.png" alt="" class="hero-icon" width="112" height="112">
+      <h1>Your NextDNS protection, close at hand.</h1>
+      <p>See what's being blocked, change your settings, and automate the routine parts with Siri and Shortcuts. PetDNS is a native app for iPhone and iPad.</p>
+      <div class="hero-actions">
+        <a href="https://apps.apple.com/us/app/petdns/id6772567385" class="btn btn-primary">Download on the App Store</a>
+        <a href="shortcuts.html" class="btn btn-secondary">See iOS Shortcuts</a>
+      </div>
+      <p class="keeping-watch">Keeping an eye on your network, with no trackers in the app</p>
+    </section>
+
+    <section class="section">
+      <div class="stacked">
+        <div class="card">
+          <h2>See what your DNS is doing, then change it.</h2>
+          <p>PetDNS shows which domains are allowed, which are blocked, and why. Search your logs, look through your analytics, and update your allowlist and denylist, all in a fully native app. A customizable Dashboard and widgets keep the essentials in view.</p>
         </div>
-      </div>
-    </div>
-  </section>
 
-  <section class="section">
-    <div class="stacked">
-      <div class="panel">
-        <div class="section-heading">Built for empowerment</div>
-        <h2 class="big-title">More powerful profile management.</h2>
-        <p class="lead">PetDNS empowers you to block trackers, monitor suspicious queries, and fine-tune security across multiple profiles for a safer, ad-free network. Built as a fully native app, it delivers powerful DNS log search, deep query analytics, and seamless allowlist and denylist management, along with a customizable dashboard and dynamic widgets.</p>
-      </div>
-
-      <div class="panel">
-        <ul class="check-list">
-          <li>Review live query activity to block unwanted domains as they appear.</li>
-          <li>Block a domain straight from your browser or copy your denylist from one profile to another using Shortcuts.</li>
-          <li>View detailed query analytics across multiple profiles.</li>
-          <li>Keep an eye on your network with home screen widgets.</li>
+        <ul class="card check-list">
+          <li>See queries live, and block an unwanted domain as it appears.</li>
+          <li>Block a domain from your browser, or copy your denylist from one profile to another, with Shortcuts.</li>
+          <li>See detailed analytics across several profiles.</li>
+          <li>Check on your network from your Home Screen with widgets.</li>
         </ul>
       </div>
+    </section>
+
+    <section class="section">
+      <h2>Clear answers, confident changes.</h2>
+
+      <div class="card-grid">
+        <article class="card">
+          <h3>Search Your Logs</h3>
+          <p>Find out exactly what's happening on your network and your devices. Filter by device or block reason to get to the cause of a problem, and view logs from several profiles together.</p>
+        </article>
+
+        <article class="card">
+          <h3>Change Your Settings</h3>
+          <p>Everything from blocklists and denylists to advanced settings is in the app, including Native Tracking Protection, Rewrites, and Parental Controls.</p>
+        </article>
+
+        <article class="card">
+          <h3>Automate with Siri and Shortcuts</h3>
+          <p>Create your own analytics reports, or build automations for the things you do often.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section promise">
+      <div class="card">
+        <h2>The PetDNS Promise</h2>
+        <p>Managing your privacy should be easy and accessible. PetDNS promises to provide all profile management features available on the NextDNS website, including data retrieval, viewing logs, and managing settings for all of your individual profiles, in the app at no cost. No paywall will ever prevent you from seeing your data.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Take a look inside.</h2>
+    <div class="screenshot-strip" tabindex="0" role="region" aria-label="App screenshots">
+      <img src="assets/images/dashboard.jpg" width="462" height="1000" loading="lazy" alt="The Dashboard, with a chart of allowed and blocked queries">
+      <img src="assets/images/logs.jpg" width="462" height="1000" loading="lazy" alt="The Logs screen">
+      <img src="assets/images/analytics.jpg" width="462" height="1000" loading="lazy" alt="The Analytics screen">
+      <img src="assets/images/log-details.jpg" width="462" height="1000" loading="lazy" alt="Details of one query in Logs">
+      <img src="assets/images/widgets.jpg" width="462" height="1000" loading="lazy" alt="PetDNS widgets">
+      <img src="assets/images/shortcuts.jpg" width="462" height="1000" loading="lazy" alt="PetDNS actions in the Shortcuts app">
     </div>
-  </section>
+    </section>
 
-  <section class="section">
-    <div class="section-heading">Why PetDNS</div>
-    <h2 class="big-title">Everything you need to monitor, optimize, and secure your network.</h2>
-
-    <div class="feature-grid">
-      <article class="feature-card">
-        <h3>Query log visibility</h3>
-        <p>Powerful DNS log search with extensive filtering shows you exactly what is happening on your network and on your devices. View logs across multiple profiles or deeply investigate issues with filters for devices and block reason.</p>
-      </article>
-
-      <article class="feature-card">
-        <h3>Fine-tuned management</h3>
-        <p>Adjust everything from blocklists and denylists to advanced settings like Native Tracking Prevention, DNS Rewrites, and Parental Controls all from the app.</p>
-      </article>
-
-      <article class="feature-card">
-        <h3>Automation</h3>
-        <p>Use Siri and Shortcuts to create your own analytics reports or build your own automations for the workflows that matter to you.</p>
-      </article>
-    </div>
-  </section>
-
-  <section class="promise">
-    <div class="promise-inner">
-      <h2>The PetDNS Promise</h2>
-      <p>Managing your privacy should be easy and accessible. PetDNS promises to provide all profile management features available on the NextDNS website, including data retrieval, viewing logs, and managing settings for all of your individual profiles, in the app at no cost. No paywall will ever prevent you from seeing your data.</p>
-    </div>
-  </section>
-
-  <section class="section screenshots">
-    <div class="section-heading">App preview</div>
-    <h2 class="big-title">See how the app fits into a real management workflow.</h2>
-    <div class="screenshot-strip">
-      <img src="assets/images/dashboard.jpg" loading="lazy" alt="PetDNS dashboard overview">
-      <img src="assets/images/logs.jpg" loading="lazy" alt="PetDNS logs overview">
-      <img src="assets/images/analytics.jpg" loading="lazy" alt="PetDNS analytics overview">
-      <img src="assets/images/log-details.jpg" loading="lazy" alt="PetDNS log detail view">
-      <img src="assets/images/connection.jpg" loading="lazy" alt="PetDNS connection overview">
-      <img src="assets/images/widgets.jpg" loading="lazy" alt="PetDNS widgets overview">
-      <img src="assets/images/shortcuts.jpg" loading="lazy" alt="Automation workflow preview">
-    </div>
-  </section>
-
-  <section class="cta-band">
-    <div class="panel">
-      <p>If you're looking for better visibility into DNS activity, a more advanced mobile management experience, or automated workflows for your multi-profile setup, PetDNS is here to help.</p>
+    <section class="section cta">
+      <h2>Ready when you are.</h2>
+      <p>PetDNS is free to download. To get started, you need a NextDNS account and its API key.</p>
       <a href="https://apps.apple.com/us/app/petdns/id6772567385" class="btn btn-primary">Download on the App Store</a>
-    </div>
-  </section>
+    </section>
+  </main>
 
   <footer>
     <p>PetDNS is a third-party management application for your NextDNS account. It is not endorsed by or affiliated with NextDNS. All trademarks are the property of their respective owners. <a href="privacy.html">PetDNS Privacy Policy</a></p>
